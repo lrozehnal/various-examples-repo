@@ -1,0 +1,17 @@
+vpc:
+  transit:
+    "cidr": "10.10.0.0/20"
+    "desc": "transit VPC - with internet access"
+    "name" : "transit VPC"
+    "region" : "ap-southeast-2"  
+
+allowed_account:
+  dev:
+    "arn": "arn:aws:iam::111111111111:root"
+    "name": "this is my DEV"
+  somebodyelse:
+    "arn": "arn:aws:iam::222222222222:root"
+    "name": "this is somebody else who wants to use it as well"
+  prod:
+    "arn": "arn:aws:iam::333333333333:root"
+    "name": "PROD"
